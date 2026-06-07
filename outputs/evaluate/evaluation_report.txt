@@ -1,0 +1,24 @@
+Credit Risk Model — Evaluation Report
+=============================================
+
+PERFORMANCE
+  AUC-ROC          : 0.7698
+  Gini Coefficient : 0.5397
+  KS Statistic     : 0.4026
+
+STABILITY
+  PSI              : 0.0002
+  Status           : Stable
+
+RECOMMENDED OPERATING POINT (10% target bad rate)
+  Threshold  : 0.525
+  Approve%   : 71.9%
+  Bad Rate   : 4.00%
+  Caught%    : 64.4%
+
+OUTPUTS
+  outputs/evaluate/roc_curve.png
+  outputs/evaluate/ks_plot.png
+  outputs/evaluate/shap_summary.png
+  outputs/evaluate/shap_bar.png
+  outputs/evaluate/psi_plot.png
