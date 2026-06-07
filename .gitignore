@@ -1,0 +1,48 @@
+# ── Raw data
+data/
+
+# ── Processed data — regenerable by running the pipeline
+outputs/train.csv
+outputs/test.csv
+outputs/modeling_data.csv
+outputs/selected_features.txt
+outputs/iv_table.csv
+
+# ── Model artifacts — large binary files, not useful to version in git
+outputs/model/lgbm_model.txt
+outputs/model/predictions.csv
+outputs/model/metrics.txt
+
+# ── Committing these
+# outputs/eda/
+# outputs/evaluate/
+# outputs/model/feature_importance.png
+
+# ── Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter (if notebooks added later)
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user

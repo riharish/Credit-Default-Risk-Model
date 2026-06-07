@@ -1,0 +1,17 @@
+# Core data
+pandas==2.3.3
+numpy==2.4.1
+
+# Visualization
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# Modeling
+scikit-learn==1.8.0
+lightgbm==4.6.0
+
+# Interpretability
+shap==0.51.0
+
+# Utilities
+scipy==1.15.3
